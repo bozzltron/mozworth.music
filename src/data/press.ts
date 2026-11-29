@@ -16,6 +16,16 @@ export interface PressItem {
 
 export const pressItems: PressItem[] = [
   {
+    id: 16,
+    category: "REVIEW",
+    title: "Push by mozworth: Review",
+    publication: "Illustrate Magazine",
+    date: "November 29, 2026",
+    description: "Illustrate Magazine calls \"Push\" \"a genuine statement of intent from a band discovering just how much power it can unleash.\"",
+    link: "https://illustratemagazine.com/push-by-mozworth-review/",
+    linkText: "Read Full Review"
+  },
+  {
     id: 15,
     category: "REVIEW",
     title: "mozworth's \"Why Not\" Makes the Case That The Mountain & The Wolf Will Have Something to Say",

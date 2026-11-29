@@ -221,6 +221,22 @@ Wow`}
     </div>
   );
 
+  const press = (
+    <div class="text-base md:text-lg leading-relaxed text-white opacity-90">
+      <h2 class="text-xl font-bold mb-4">Press Coverage</h2>
+      <div class="mb-6">
+        <h3 class="text-lg font-semibold mb-2">Illustrate Magazine Review</h3>
+        <p class="text-white/70 mb-2">November 29, 2026</p>
+        <p class="mb-3">
+          Illustrate Magazine calls "Push" "a genuine statement of intent from a band discovering just how much power it can unleash," praising its "Texas-meets-surf character" and the contrast between "dry, ripping riffs and shimmering, reverb-drenched passages."
+        </p>
+        <a href="https://illustratemagazine.com/push-by-mozworth-review/" target="_blank" rel="noopener noreferrer" class="inline-block text-teal-300 hover:text-teal-200 underline">
+          Read Full Review →
+        </a>
+      </div>
+    </div>
+  );
+
   const credits = (
     <div class="text-base md:text-lg leading-relaxed text-white opacity-90">
       <p>Songwriting by Michael Bosworth</p>
@@ -242,6 +258,7 @@ Wow`}
   const tabs = [
     { label: "Lyrics", content: lyrics },
     { label: "Press Release", content: pressRelease },
+    { label: "Press", content: press },
     { label: "Credits", content: credits },
   ];
 
@@ -255,7 +272,7 @@ Wow`}
         image="https://mozworth.music/mozworth-push.webp"
         imageAlt="Push by mozworth - single artwork"
         publishDate={RELEASE_DATE}
-        modifiedDate="2026-11-25"
+        modifiedDate="2026-11-29"
         structuredData={{
           "@context": "https://schema.org",
           "@type": "MusicRecording",
@@ -270,7 +287,7 @@ Wow`}
           },
           "image": "https://mozworth.music/mozworth-push.webp",
           "datePublished": RELEASE_DATE,
-          "dateModified": "2026-11-25",
+          "dateModified": "2026-11-29",
           "url": "https://mozworth.music/songs/push/"
         }}
       />
