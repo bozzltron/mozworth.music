@@ -225,6 +225,16 @@ Wow`}
     <div class="text-base md:text-lg leading-relaxed text-white opacity-90">
       <h2 class="text-xl font-bold mb-4">Press Coverage</h2>
       <div class="mb-6">
+        <h3 class="text-lg font-semibold mb-2">Cougar Microbes Selects</h3>
+        <p class="text-white/70 mb-2">December 3, 2026</p>
+        <p class="mb-3">
+          Cougar Microbes includes "Push" in its indie selects, saying the track "captures a band becoming more confident in its sound" and that it "can sound like a straight-up rock charge one moment, then open into something much more expansive the next."
+        </p>
+        <a href="https://www.cougarmicrobes.com/2026/12/indie-november-2026-4/" target="_blank" rel="noopener noreferrer" class="inline-block text-teal-300 hover:text-teal-200 underline">
+          Read Full Review →
+        </a>
+      </div>
+      <div class="mb-6">
         <h3 class="text-lg font-semibold mb-2">Illustrate Magazine Review</h3>
         <p class="text-white/70 mb-2">November 29, 2026</p>
         <p class="mb-3">
@@ -272,7 +282,7 @@ Wow`}
         image="https://mozworth.music/mozworth-push.webp"
         imageAlt="Push by mozworth - single artwork"
         publishDate={RELEASE_DATE}
-        modifiedDate="2026-11-29"
+        modifiedDate="2026-12-07"
         structuredData={{
           "@context": "https://schema.org",
           "@type": "MusicRecording",
@@ -287,7 +297,7 @@ Wow`}
           },
           "image": "https://mozworth.music/mozworth-push.webp",
           "datePublished": RELEASE_DATE,
-          "dateModified": "2026-11-29",
+          "dateModified": "2026-12-07",
           "url": "https://mozworth.music/songs/push/"
         }}
       />

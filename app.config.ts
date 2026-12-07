@@ -5,7 +5,7 @@ import { VitePWA } from "vite-plugin-pwa";
 // Bumped by scripts/update-sw-cache.js — do not edit by hand.
 // Referenced in the VitePWA workbox cacheNames below so any bump
 // invalidates the precache and runtime caches on the next build.
-const SW_REVISION = '2026-11-29T15:14:05.215Z';
+const SW_REVISION = '2026-12-07T15:52:58.861Z';
 
 export default defineConfig({
   vite: {

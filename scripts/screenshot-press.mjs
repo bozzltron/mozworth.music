@@ -26,6 +26,13 @@ const VIEWPORT = { width: 1280, height: 720 };
 const NAV_TIMEOUT_MS = 120_000;
 
 /**
+ * Headless Chrome's default UA advertises "HeadlessChrome", which trips bot
+ * protection (Cloudflare challenges) on some publishers. Present as desktop Chrome.
+ */
+const USER_AGENT =
+  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+
+/**
  * After `load`, wait for fonts / lazy images / client hydration.
  * `networkidle2` often never fires on sites with analytics or long-polling.
  */
@@ -34,6 +41,12 @@ const DEFAULT_SETTLE_MS = 5_000;
 // Mirror of press items — optional `settleAfterLoadMs` for slow SPAs / heavy pages,
 // optional `fullPage: true` to capture the whole scrollable page instead of the viewport
 const PRESS_LINKS = [
+  {
+    id: 17,
+    link: "https://www.cougarmicrobes.com/2026/12/indie-november-2026-4/",
+    fullPage: true,
+    settleAfterLoadMs: 20_000
+  },
   {
     id: 16,
     link: "https://illustratemagazine.com/push-by-mozworth-review/",
@@ -117,7 +130,10 @@ async function main() {
     console.log(`Recapture mode: ids ${[...onlyIds].join(", ")}`);
   }
 
-  const browser = await puppeteer.default.launch({ headless: true });
+  const browser = await puppeteer.default.launch({
+    headless: true,
+    args: ["--disable-blink-features=AutomationControlled"]
+  });
 
   try {
     for (const entry of toCapture) {
@@ -127,6 +143,7 @@ async function main() {
       let page;
       try {
         page = await browser.newPage();
+        await page.setUserAgent(USER_AGENT);
         await page.setViewport(VIEWPORT);
         await page.goto(link, {
           waitUntil: "load",

@@ -16,6 +16,16 @@ export interface PressItem {
 
 export const pressItems: PressItem[] = [
   {
+    id: 17,
+    category: "REVIEW",
+    title: "Cougar Microbes Selects: Indie November 2026 #5",
+    publication: "Cougar Microbes",
+    date: "December 3, 2026",
+    description: "Cougar Microbes includes \"Push\" in its indie selects, saying the track \"captures a band becoming more confident in its sound.\"",
+    link: "https://www.cougarmicrobes.com/2026/12/indie-november-2026-4/",
+    linkText: "Read Full Review"
+  },
+  {
     id: 16,
     category: "REVIEW",
     title: "Push by mozworth: Review",
