@@ -16,6 +16,16 @@ export interface PressItem {
 
 export const pressItems: PressItem[] = [
   {
+    id: 18,
+    category: "REVIEW",
+    title: "mozworth – \"Push\"",
+    publication: "Obscure Sound",
+    date: "December 8, 2026",
+    description: "Obscure Sound calls \"Push\" a \"surf-influenced alternative rock single,\" praising the band's \"more expansive full-band sound\" and concluding that \"the four-piece thoroughly impresses.\"",
+    link: "https://www.obscuresound.com/2026/12/mozworth-push/",
+    linkText: "Read Full Review"
+  },
+  {
     id: 17,
     category: "REVIEW",
     title: "Cougar Microbes Selects: Indie November 2026 #5",

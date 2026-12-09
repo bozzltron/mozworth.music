@@ -42,6 +42,11 @@ const DEFAULT_SETTLE_MS = 5_000;
 // optional `fullPage: true` to capture the whole scrollable page instead of the viewport
 const PRESS_LINKS = [
   {
+    id: 18,
+    link: "https://www.obscuresound.com/2026/12/mozworth-push/",
+    fullPage: true
+  },
+  {
     id: 17,
     link: "https://www.cougarmicrobes.com/2026/12/indie-november-2026-4/",
     fullPage: true,

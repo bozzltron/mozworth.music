@@ -225,6 +225,16 @@ Wow`}
     <div class="text-base md:text-lg leading-relaxed text-white opacity-90">
       <h2 class="text-xl font-bold mb-4">Press Coverage</h2>
       <div class="mb-6">
+        <h3 class="text-lg font-semibold mb-2">Obscure Sound Feature</h3>
+        <p class="text-white/70 mb-2">December 8, 2026</p>
+        <p class="mb-3">
+          Obscure Sound calls "Push" a "surf-influenced alternative rock single," praising its "more expansive full-band sound" and concluding that "the four-piece thoroughly impresses."
+        </p>
+        <a href="https://www.obscuresound.com/2026/12/mozworth-push/" target="_blank" rel="noopener noreferrer" class="inline-block text-teal-300 hover:text-teal-200 underline">
+          Read Full Review →
+        </a>
+      </div>
+      <div class="mb-6">
         <h3 class="text-lg font-semibold mb-2">Cougar Microbes Selects</h3>
         <p class="text-white/70 mb-2">December 3, 2026</p>
         <p class="mb-3">
@@ -282,7 +292,7 @@ Wow`}
         image="https://mozworth.music/mozworth-push.webp"
         imageAlt="Push by mozworth - single artwork"
         publishDate={RELEASE_DATE}
-        modifiedDate="2026-12-07"
+        modifiedDate="2026-12-09"
         structuredData={{
           "@context": "https://schema.org",
           "@type": "MusicRecording",
@@ -297,7 +307,7 @@ Wow`}
           },
           "image": "https://mozworth.music/mozworth-push.webp",
           "datePublished": RELEASE_DATE,
-          "dateModified": "2026-12-07",
+          "dateModified": "2026-12-09",
           "url": "https://mozworth.music/songs/push/"
         }}
       />
