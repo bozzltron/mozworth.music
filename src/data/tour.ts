@@ -116,6 +116,16 @@ export const tourEvents: TourEvent[] = [
     "1100 Baylor St, Austin, TX 78703"
   ),
   event(
+    "2027-03-21",
+    "Sunday, March 21, 2027",
+    "It's a Van Fest",
+    "4:15pm\n\nLineup TBA\nAustin, TX",
+    [
+      { label: "RSVP", href: "https://vancerts.com/rsvp", ariaLabel: "RSVP for It's a Van Fest (opens in new tab)" },
+    ],
+    "16:15"
+  ),
+  event(
     "2026-04-25",
     "Saturday, April 25, 2026",
     "Hanovers Draught Haus",
