@@ -141,6 +141,7 @@ async function main() {
     { src: "goodbye_colorado_cover.webp", base: "goodbye-colorado" },
     { src: "postcard_cover.webp", base: "postcard" },
     { src: "Why-Not.webp", base: "why-not", closeupOffsetX: -0.215 },
+    { src: "mozworth-push.webp", base: "push", closeupOffsetX: 0.15 },
   ];
 
   for (const { src, base, closeupPosition, closeupOffsetX } of albums) {

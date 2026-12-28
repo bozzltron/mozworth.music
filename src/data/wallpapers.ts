@@ -23,4 +23,5 @@ export const wallpapers: Wallpaper[] = [
   { id: "goodbye-colorado-closeup", title: "Goodbye Colorado (close-up)", source: "/wallpapers/goodbye-colorado-closeup.webp", category: "album" },
   { id: "postcard-closeup", title: "Postcard (close-up)", source: "/wallpapers/postcard-closeup.webp", category: "album" },
   { id: "why-not-closeup", title: "Why Not (close-up)", source: "/wallpapers/why-not-closeup.webp", category: "album" },
+  { id: "push-closeup", title: "Push (close-up)", source: "/wallpapers/push-closeup.webp", category: "album" },
 ];
